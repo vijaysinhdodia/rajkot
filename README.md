@@ -62,5 +62,5 @@ Contributions are welcome: map fixes, new sights, bug fixes and features. Read [
 
 Code: [MIT](LICENSE). Map data: © OpenStreetMap contributors (ODbL) and Overture Maps Foundation (ODbL, CDLA-Permissive-2.0). Traffic and search: © TomTom.
 
-Built by [Akshay Maru](https://akshaymaru.xyz).
+Built by [Vijaysinh Dodia](https://github.com/vijaysinhdodia).
 
