@@ -49,7 +49,7 @@ export default function Overlay(props) {
         <div className="byline">
           Built by{' '}
           <a href="https://akshaymaru.xyz" target="_blank" rel="noopener">
-            Akshay Maru
+           Vijaysinh Dodia
           </a>
         </div>
         <div className="clock">
