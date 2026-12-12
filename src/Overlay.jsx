@@ -48,7 +48,7 @@ export default function Overlay(props) {
         </div>
         <div className="byline">
           Built by{' '}
-          <a href="https://akshaymaru.xyz" target="_blank" rel="noopener">
+          <a href="https://github.com/vijaysinhdodia" target="_blank" rel="noopener">
            Vijaysinh Dodia
           </a>
         </div>
