@@ -61,6 +61,12 @@ export const SIGHTS = [
     lat: 22.26793, lon: 70.83522, tag: 'Lake',
     blurb: 'Reservoir on the Aji river with a garden and quiet evening viewpoints.',
   },
+  {
+  name: 'Home',
+  lat: 22.29151, lon: 70.72990, tag: 'Home',
+  blurb: 'Vijaysinh Home.',
+  approx: true,
+},
 ]
 
 export function sightPos(center, s) {
