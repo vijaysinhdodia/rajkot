@@ -63,7 +63,7 @@ export const SIGHTS = [
   },
   {
   name: 'Home',
-  lat: 22.2915099, lon: 70.7298981, tag: 'Home',
+  lat: 22.29151, lon: 70.72740, tag: 'Home',
   blurb: 'Vijaysinh Home.',
   approx: true,
 },
